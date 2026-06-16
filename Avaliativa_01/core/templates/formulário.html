@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz</title>
+</head>
+<body>
+    <h1>Quiz</h1>
+    <form method="POST" action="/correcacao/">
+        {% csrf_token %}
+        <p>Nome: <input type="text" name="nome" required></p>
+
+        <p><strong>Questão 1: Qual é a capital do Brasil?</strong></p>
+        <input type="radio" name="q1" value="a" required> Brasília<br>
+        <input type="radio" name="q1" value="b"> São Paulo<br>
+        <input type="radio" name="q1" value="c"> Rio de Janeiro<br>
+
+        <p><strong>Questão 2: 2 + 2 é igual a?</strong></p>
+        <input type="radio" name="q2" value="a"> 3<br>
+        <input type="radio" name="q2" value="b" required> 4<br>
+        <input type="radio" name="q2" value="c"> 5<br>
+
+        <p><strong>Questão 3: Qual é o maior planeta do Sistema Solar?</strong></p>
+        <input type="radio" name="q3" value="a"> Terra<br>
+        <input type="radio" name="q3" value="b"> Marte<br>
+        <input type="radio" name="q3" value="c" required> Júpiter<br>
+
+        <br><button type="submit">CORRIGIR</button>
+    </form>
+</body>
+</html>
